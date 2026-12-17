@@ -68,5 +68,28 @@ public class MovieTicket {
         this.price =
                 price;
     }
+    public void
+    book() {
+        if (booked) {
+            System.out.println("Already booked");
+        } else {
+            booked = true;
+        }
+    }
+    public void
+    cancel() {
+        booked =
+                false;
+    }
+    public
+    boolean isFree() {
+        return
+                !booked;
+    }
+    @Override
+    public String toString() {
+        return "Ticket #" + id + " " + title + " seat " + seat + " price " + price + " booked " + booked;
+    }
+
 }
 
