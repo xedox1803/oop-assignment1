@@ -26,5 +26,11 @@ public class Main {
         cinema.removeById(99);
         System.out.println("Tickets left: " + cinema.getCount());
         cinema.printAll();
+
+        try {
+            MovieTicket bad = new MovieTicket("Bad", 500, 1000);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
     }
 }
