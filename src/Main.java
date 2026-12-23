@@ -14,5 +14,17 @@ public class Main {
         cinema.add(new MovieTicket("Barbie", 20, 1500));
 
         cinema.printAll();
+
+        t1.book();
+        t1.book();
+
+        System.out.println("Average price: " + cinema.averagePrice());
+        System.out.println("Free seats: " + cinema.countFree());
+        System.out.println("Found: " + cinema.findById(2));
+
+        cinema.removeById(2);
+        cinema.removeById(99);
+        System.out.println("Tickets left: " + cinema.getCount());
+        cinema.printAll();
     }
 }
